@@ -1,0 +1,11 @@
+{
+  "name": "Ruzifa Health demo data",
+  "built": "2026-12-27",
+  "source": "https://ruzifahealth.devhafizur.com",
+  "files": ["content.xml", "widgets.wie", "customizer.dat"],
+  "demos": [
+    "home-clinic", "home-telehealth", "home-care", "home-therapist", "home-mental-health",
+    "home-dental", "home-physio", "home-pediatrics", "home-telehealth-2", "home-telehealth-3",
+    "home-telehealth-4", "home-care-2", "home-mental-health-2", "home-mental-health-3", "home-mental-health-4"
+  ]
+}
